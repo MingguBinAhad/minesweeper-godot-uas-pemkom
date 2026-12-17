@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://br3hd7bxffyod"]
+
+[ext_resource type="Script" uid="uid://b1b7nnt70drkl" path="res://main.gd" id="1_ig7tw"]
+
+[node name="Main" type="Control" unique_id=1589747922]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_ig7tw")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1697067595]
+layout_mode = 1
+offset_right = 325.0
+offset_bottom = 213.0
+alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer" unique_id=1640522448]
+layout_mode = 2
+
+[node name="InputNama" type="LineEdit" parent="VBoxContainer/HBoxContainer" unique_id=1499391189]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+placeholder_text = "Masukkan nama pemain..."
+
+[node name="TombolMulai" type="Button" parent="VBoxContainer/HBoxContainer" unique_id=981806310]
+layout_mode = 2
+text = "MULAI/ULANG"
+
+[node name="LabelStatus" type="Label" parent="VBoxContainer" unique_id=1059445459]
+layout_mode = 2
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer" unique_id=750214071]
+layout_mode = 2
+
+[node name="LabelRiwayat" type="Label" parent="VBoxContainer" unique_id=255747955]
+layout_mode = 2
+text = "Riwayat Permainan"
+
+[node name="DaftarRiwayat" type="ItemList" parent="VBoxContainer" unique_id=1141098001]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
